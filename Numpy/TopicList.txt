@@ -1,0 +1,31 @@
+------Outline ----
+
+1. numpy introduction , done
+2. Array basics , done 
+3.Array vs List , done 
+4.Dot product , done 
+5.Speed Test array vs list  , done
+6.Multidimensional array (nd-array)  , done
+7.Array indexing/slicing/boolean indexing   , done
+8.Reshape   , done
+9.Concatenation , done
+10.Broadcasting  , done
+11.Function and Axes
+12.Datatypes  , done
+13.copying  , done 
+14.Generating arrays , done
+15.Random numbers  , done 
+16.Linear algebra(np.linalg)   , done
+    -Eigenvalues
+    -solving linear systems
+17.Loading data from  , done
+
+
+
+----what is numpy------
+
+1.core library for scientific computing in python
+    -used in data science , machine learning  , deep learning
+    -scikit-learn , matplotlib , pandas....
+2. High performance Multidimensional array --> FAST
+3. Mathamatical operations with array

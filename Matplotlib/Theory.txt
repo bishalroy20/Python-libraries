@@ -1,0 +1,82 @@
+What is Data visualization ?
+
+--> converting boring data to visual data like charts , graphs and bar chart is called data visualization . 
+
+Why we need it ?
+
+--> Data science
+--> Business / Marketing
+--> Healthcare 
+--> Finance
+--> Education
+
+pictures speack louder than number .
+
+python libraries for data visualization .
+1. Matplotlib
+2. Seaborn
+3. Plotly
+4. Pandas (Plot)
+
+
+Advantages of data visualization .
+1. saves time
+2. easy communication
+3. spot trends and patterns
+4. better decision Marking 
+5. handles big data well 
+
+
+Matplotlib --> Matlab ploting library
+
+Here what you can do ?
+1. line graphs
+2. Bar chart 
+3. Pie chart
+4. Histogram
+5. Scatter plot
+
+
+install --> pip install matplotlib
+
+
+
+Key term you should know 
+1. Data point
+2. x-axis , y-axis
+3. Figure
+4. Axes
+5. Plot
+6. Marker , (o , s , D , x , +)
+7. Line Style , (-solid , --dashed , :dotted , -. dash dotted)
+8. Color
+9. Legend
+10. Label
+11. Title
+12. Grid
+13. Function
+14. Method
+15. Parameters
+16. Keyword Arguments
+17. Object oriented API
+18. DPI
+19. Backend
+
+
+------------Pyplot and its Function----------
+
+pyplot is a collection of function inside matplotlib by which we can create and style plot .
+
+
+
+------------pyplot-------------Object oriented API-----
+    easy to use                 use in large project
+    global state controll       i am controlling
+    beginner                    next label intermedeate
+
+
+
+Data visualization using Matplotlib
+
+
+

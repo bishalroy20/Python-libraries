@@ -1,0 +1,111 @@
+Part 1
+
+
+Data manipulation : Changing organizing or preparing data to make it useful and easier to understand . To clean , transform and structure raw data for better usability .
+example : organizing a grocery list , fixing errors in a student record .
+
+data analysis : extracting patterns , trends and insights from the data to solve problems .
+To answer questions or identify trends using data .
+example : analyzing sales trends , tracking fitness progress .
+
+
+
+what is pandas? (wes mckinni )
+pandas is a powerful and popular python library designed for data manipulation (cleaning , transforming and structureing data ) and data analysis (finding patterns , trends and insights) .
+
+it simplifies working with structured datasets like tables , spreadsheets or time series data .
+
+
+
+
+install pandas
+1. using pip (python package installer)
+pip install pandas
+
+2. using conda (Anaconda)
+conda install pandas
+
+import pandas (use the following shorthand in your python script)
+import pandas as pd 
+
+
+
+series : a series in a one-dimensional labeled array that can hold any data type : integer , floats , strings or even python objects. Each element in the series has a unique label called an index .
+
+
+DataFrame : a dataframe is a two-dimensional labeled data structure in pandas , similar to a table in a database , an excel spreadsheet or a sql table . it consists of row and columns . 
+
+
+
+
+-------------------------------
+1-understand the dataset
+2-identify the data
+3-plan next steps
+
+
+
+why we need to understand data ?
+-columns and row number 
+-which type of data stored
+-missing data which columns
+
+info()
+-number of row columns
+- col name 
+-data type int64 or float64
+-non null counts
+-memory usage of DataFrame
+
+--------------------
+//6
+How big your dataset and what are the names of columns you have ?
+
+--shape and columns method
+
+
+//7------------------
+
+1 . select specific column
+2 . filter rows
+3 . combine multiple conditions
+
+
+solution
+1. col select -  square brackets
+2. row select - boolean condition (filtering rows)
+
+selecting columns
+1- a series (one data return korle series return korbe)
+2- dataframe multiple columns of data (jodi multiple data return kori) 
+
+
+filtering rows
+1. filter data based on condition
+
+filtered_rows = df[df["salary"] > 50000]  // for one condition
+
+filtered_mul_rows = df[(df["column"] > value) & (df["column"] < value)]  //multiple condition
+
+
+
+boolean indexing
+1. if true it work
+
+column = df['column name']  //1 column
+subset = df[["col1" , "col2" , ...]]  //multiple condition
+
+first -> save -> row_col -> info -> describe -> topic -> select_filter .
+-----------------------------------------------------------Part 2-----------------------------------------
+
+8 . add a new column to a dataframe
+
+9. updating values
+
+10. missing data handle
+-->NaN (Not a Number)
+-->None (for object data types)
+
+isnull()
+-True - NaN is missing
+-False - value is present
